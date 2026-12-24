@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+google-genai
+edge-tts
+pygame
+requests
+pyinstaller
