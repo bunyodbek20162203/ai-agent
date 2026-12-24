@@ -6,3 +6,7 @@ edge-tts
 pygame
 requests
 pyinstaller
+fastapi
+uvicorn
+pydantic
+requests
